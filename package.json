@@ -1,0 +1,18 @@
+{
+  "name": "lol-discord-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that notifies a channel when a LoL player finishes a game",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "discord.js": "^14.15.2",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.3"
+  }
+}
